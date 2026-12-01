@@ -13,3 +13,6 @@ LPT port logic 0, 0.8V max
 E84 port uses +24V +/-6V, 100mA max  
 E84 port Signal ON is active_low, typ 10mA, 1.8V Max  
 E84 port Signal OFF is active_high, typ 200uA, 18V Min  
+
+### e84 monitor, c source code and exe
+![E84_monitor/detected_com4.JPG](E84_monitor/detected_com4.JPG)
